@@ -100,12 +100,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     vendor.audio.feature.thermal_listener.enable=true \
 
-# USB HAL
-PRODUCT_PACKAGES += \
-    android.hardware.usb-service.redfin
-PRODUCT_PACKAGES += \
-    android.hardware.usb.gadget-service.redfin
-
 # Vibrator HAL
 PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.redfin
@@ -149,11 +143,6 @@ PRODUCT_COPY_FILES += \
 # Display configuration
 PRODUCT_COPY_FILES += \
     device/google/redfin/displayconfig/display_id_4630946523002478721.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946523002478721.xml
-
-
-# Audio effects
-PRODUCT_PACKAGES += \
-    libqcomvoiceprocessingdescriptors
 
 # SKU specific RROs
 PRODUCT_PACKAGES += \
